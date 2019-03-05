@@ -13,3 +13,10 @@
 ```
 tbx-40.2.0.0-win.exe team info -proxy 192.168.1.10:8080
 ```
+
+ファイアウォールにて宛先フィルタリングを行なっている場合には次のアドレスがホワイトリストに追加されているかを確認の上、Webブラウザなどでも正しくアクセスできるか確認してください。
+
+* www.dropbox.com
+* api.dropboxapi.com
+* content.dropboxapi.com
+
