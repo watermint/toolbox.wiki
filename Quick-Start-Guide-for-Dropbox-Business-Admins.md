@@ -17,7 +17,7 @@ Download the pre-compiled executables from the [latest release page on GitHub](h
 1. In Windows, open a command prompt and cd to the directory which contains the Watermint executable
 2. run `tbx.exe`and you should see the following output;
 
-![If you get this sort of output, you’re ready to use the Watermint Toolbox](https://www.dropbox.com/s/crdh3oyy6vv0tol/quick-start-001.png?dl=0)
+![If you get this sort of output, you’re ready to use the Watermint Toolbox](https://www.dropbox.com/s/crdh3oyy6vv0tol/quick-start-001.png?dl=1)
 
 # How to test run Watermint application on Mac OS
 
