@@ -4,6 +4,13 @@ Below two command will add members, or delete members from team folders and thei
 * [teamfolder member add](https://github.com/watermint/toolbox/blob/master/doc/generated/teamfolder-member-add.md)
 * [teamfolder member delete](https://github.com/watermint/toolbox/blob/master/doc/generated/teamfolder-member-delete.md)
 
+If you wanted to know who can access to team folders, please use the command below.
+* [teamfolder member list](https://github.com/watermint/toolbox/blob/master/doc/generated/teamfolder-member-list.md)
+* [team content member list](https://github.com/watermint/toolbox/blob/master/doc/generated/team-content-member-list.md)
+
+The command `teamfolder member list` is designed only for team folders. 
+If you wanted to include shared folders in the team, please use the command `team content member list`.
+
 # Adding members to team folders
 
 For the command `teamfolder member add`, the command will create team folders if the team folder does not exist for the name in the team.
