@@ -25,8 +25,8 @@ Command will do:
 1. Create the team folder "Sales" if that does not exist.
 2. Add the group "Tokyo Sales Team" as editor of the team folder "Sales".
 3. Add the group "Sydney Sales Team" as editor of the team folder "Sales".
-4. Add the member "alex@example.com" as a viewer of the folder "Sales/Report".
-5. Add the member "kevin@example.com" as a viewer of the folder "Sales/Report/Monthly".
+4. Add the member `alex@example.com` as a viewer of the folder "Sales/Report".
+5. Add the member `kevin@example.com` as a viewer of the folder "Sales/Report/Monthly".
 6. Create the team folder "HR" if that does not exist.
 7. Add the group "HR Team" as editor of the team folder "HR".
 8. Add the group "Directors" as editor of the team folder "HR/Hiring".
@@ -49,6 +49,6 @@ Sales,Report,viewer,alex@example.com
 
 Command will do:
 1. Delete the "Tokyo Sales Team" from the team folder "Sales".
-2. Delete the member "alex@example.com" from the folder "Sales/Report".
+2. Delete the member `alex@example.com` from the folder "Sales/Report".
 
 Please see more detail on [the command manual](https://github.com/watermint/toolbox/blob/master/doc/generated/teamfolder-member-delete.md).
