@@ -42,7 +42,7 @@ Once you get this working, you can then move onto other Watermint commands for y
 
 3. As it states in the listed three steps, copy the url and paste it into your web browser and you will get a prompt in your web browser to sign into Dropbox (if not signed in) and then a prompt to allow Watermint to connect to your Dropbox instance. 
 
-![The prompt will look like this, click [Allow] to authorise the connection.](https://watermint.github.io/toolbox/images/quick-start-004.png)
+![The prompt will look like this, click [Allow] to authorise the connection.](https://www.dropbox.com/s/ubkqvcfzntftk7u/quick-start-004.png?raw=1)
 
 4. Once you have authorised the connection for Watermint you will receive a code to copy as shown below:
 
