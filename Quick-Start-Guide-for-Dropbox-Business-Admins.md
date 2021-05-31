@@ -46,7 +46,7 @@ Once you get this working, you can then move onto other Watermint commands for y
 
 4. Once you have authorised the connection for Watermint you will receive a code to copy as shown below:
 
-![Copy the code to your clipboard](https://watermint.github.io/toolbox/images/quick-start-005.png)
+![Copy the code to your clipboard](https://www.dropbox.com/s/ogs9dujjmkgoz66/quick-start-005.png?raw=1)
 
 5. return to your terminal or command prompt window and paste the code into the command prompt and hit [Enter] and you should get a response indicating that you have successfully connected to the team;
 
