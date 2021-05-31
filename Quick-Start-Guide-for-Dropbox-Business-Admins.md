@@ -38,7 +38,7 @@ Once you get this working, you can then move onto other Watermint commands for y
     b. For Mac OS, run `./tbx connect business_info`
 2. You should see the following;
 
-![Connecting](https://watermint.github.io/toolbox/images/quick-start-003.png)
+![Connecting](https://www.dropbox.com/s/1agpebny018vlw4/quick-start-003.png?raw=1)
 
 3. As it states in the listed three steps, copy the url and paste it into your web browser and you will get a prompt in your web browser to sign into Dropbox (if not signed in) and then a prompt to allow Watermint to connect to your Dropbox instance. 
 
