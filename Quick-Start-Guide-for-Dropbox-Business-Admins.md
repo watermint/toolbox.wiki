@@ -50,7 +50,7 @@ Once you get this working, you can then move onto other Watermint commands for y
 
 5. return to your terminal or command prompt window and paste the code into the command prompt and hit [Enter] and you should get a response indicating that you have successfully connected to the team;
 
-![This indicates you have connected to the team, and it will list the user you used to make the connection](https://watermint.github.io/toolbox/images/quick-start-006.png)
+![This indicates you have connected to the team, and it will list the user you used to make the connection](https://www.dropbox.com/s/859j0ifmj7udiob/quick-start-006.png?raw=1)
 
 Now that you have installed and tested Watermint, you can move onto more complex uses of the tool. A full list of available commands is available in the [readme.md file on the GitHub](https://github.com/watermint/toolbox/blob/master/README.md) project page.
 
