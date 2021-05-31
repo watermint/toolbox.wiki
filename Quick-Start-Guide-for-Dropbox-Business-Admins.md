@@ -24,7 +24,7 @@ Download the pre-compiled executables from the [latest release page on GitHub](h
 1. In Mac OS, open a terminal window and cd to the directory which containts the Watermint executable.
 2. run `./tbx` and you should see the following output;
 
-![If you get this sort of output, you’re ready to use the Watermint Toolbox](https://watermint.github.io/toolbox/images/quick-start-002.png)
+![If you get this sort of output, you’re ready to use the Watermint Toolbox](https://www.dropbox.com/s/j99rhbcfp2t75mm/quick-start-002.png?raw=1)
 
 # Connecting and running your first Watermint command
 
